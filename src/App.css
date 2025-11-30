@@ -1,0 +1,89 @@
+.name,
+.album-title{
+color:whitesmoke;
+font-family:"MedievalSharp", cursive;
+}
+svg{
+  width:300px;
+  height:300px;
+  display: block;
+  margin-top: auto;
+}
+textPath{
+  color:whitesmoke
+}
+
+text{
+  color: white;
+}
+
+.wizard-pic{
+  filter:grayscale(1);
+  opacity: 0;
+}
+
+.album-container{
+  background-color: black;
+  background: linear-gradient(104deg,rgb(46, 25, 25) 10%, rgb(91, 10, 10) 50%, rgb(98, 68, 25) 100%);
+}
+
+.semi-circle-one{
+  width:1700px;
+  height: 1700px;
+  position: absolute;
+  border: solid 10px;
+  background-color: rgba(158, 110, 43, 0.284);
+  border-color: rgba(158, 110, 43, 0.284);
+  background: linear-gradient(104deg,rgb(96, 66, 24) 10%, rgb(86, 10, 10) 50%,rgb(45, 25, 25)  100%);
+  border-radius: 50%;
+  top:140px
+}
+
+.shape-one{
+  position: absolute;
+  border-radius: 50%;
+  width: 300px;
+  height: 100px;
+  background-color: rgba(165, 42, 42, 0.206);
+  rotate: 36deg;
+}
+
+.shape-two{
+  position: absolute;
+  border-radius: 50%;
+  width: 150px;
+  height: 600px;
+  background-color: rgba(165, 42, 42, 0.206);
+  rotate: 136deg;
+}
+
+.shape-three{
+  position: absolute;
+  border-radius: 50%;
+  width: 400px;
+  height: 300px;
+  background-color: rgba(165, 42, 42, 0.206);
+  rotate: -10deg;
+}
+.shape-four{
+  position: absolute;
+  border-radius: 50%;
+  width: 300px;
+  height: 100px;
+  background-color: rgba(165, 42, 42, 0.206);
+  rotate: 6deg;
+}
+
+.shape-five{
+  position: absolute;
+  border-radius: 50%;
+  width: 600px;
+  height: 300px;
+  background-color: rgba(165, 42, 42, 0.206);
+  rotate: 10deg;
+}
+
+.title,
+.name{
+  filter: grayscale(40%);
+}
